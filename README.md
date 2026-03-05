@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection
+## Credit Card Fraud Detection
 
 This project implements a machine learning model to detect fraudulent credit card transactions using a real-world dataset containing **284,807 transactions**. The dataset is highly imbalanced, with only a small number of fraudulent transactions compared to legitimate ones. To address this issue, **undersampling** was used to create a balanced dataset for model training.
 
